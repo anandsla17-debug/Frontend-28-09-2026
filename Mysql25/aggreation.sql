@@ -129,7 +129,7 @@ select max(staff_salary) from staff_table;
 
 -- group by and order by
 
-select avg(staff_salary) , staff_role from staff_table group by staff_role;
+select avg(staff_salary) , staff_role  from staff_table group by staff_role;
 -- count
 select count(staff_id) ,staff_role from staff_table group by staff_role;
 

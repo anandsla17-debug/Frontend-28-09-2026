@@ -60,6 +60,6 @@ union
 s1.studentname,s1.studentmark,s1.studentsubject from teacher as t1 right join  
 student as s1 on t1.subjectname=s1.studentsubject ;
 
- 
- 
- 
+ -- self => inner right left
+select l1.studentid,l1.studentname,l1.studentmark,l1.studentsubject  
+from student as l1  inner join student as r2 on  l1.studentmark<=r2.studentmark;

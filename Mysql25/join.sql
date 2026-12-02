@@ -38,3 +38,28 @@ values(78,"kumar",60,"maths"),
 select t1.subjectname,t1.staffname,t1.yearofexperience,s1.studentid,
 s1.studentname,s1.studentmark,s1.studentsubject from teacher as t1 inner join  
 student as s1 on t1.subjectname=s1.studentsubject;
+
+select t1.subjectname,t1.staffname,t1.yearofexperience,s1.studentid,
+s1.studentname,s1.studentmark,s1.studentsubject from teacher as t1 left join  
+student as s1 on t1.subjectname=s1.studentsubject;
+select t1.subjectname,t1.staffname,t1.yearofexperience,s1.studentid,
+s1.studentname,s1.studentmark,s1.studentsubject from teacher as t1 right join 
+ student as s1 on t1.subjectname=s1.studentsubject;
+ 
+ -- cross join
+ select t1.subjectname,t1.staffname,t1.yearofexperience,
+ s1.studentid,s1.studentname,s1.studentmark,s1.studentsubject 
+ from teacher as t1 cross join student as s1 order by studentname;
+ 
+ -- full join
+ select t1.subjectname,t1.staffname,t1.yearofexperience,s1.studentid,
+s1.studentname,s1.studentmark,s1.studentsubject from teacher as t1 left join  
+student as s1 on t1.subjectname=s1.studentsubject 
+union
+ select t1.subjectname,t1.staffname,t1.yearofexperience,s1.studentid,
+s1.studentname,s1.studentmark,s1.studentsubject from teacher as t1 right join  
+student as s1 on t1.subjectname=s1.studentsubject ;
+
+ 
+ 
+ 

@@ -9,6 +9,7 @@ staff_name varchar(50),
 staff_salary double,staff_role varchar(50)
 );
 
+
 insert into staff_table (id, staff_id, staff_doj, staff_name, staff_salary, staff_role) values
 (1, 1001, '2020-01-15', 'Anand', 45000, 'Developer'),
 (2, 1002, '2019-03-20', 'Arun', 55000, 'Manager'),
